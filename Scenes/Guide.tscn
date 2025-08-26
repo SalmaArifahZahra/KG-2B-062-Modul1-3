@@ -1,0 +1,56 @@
+[gd_scene load_steps=3 format=3 uid="uid://nojcglhyeuyh"]
+
+[ext_resource type="Script" uid="uid://yffgivp8o1y3" path="res://Scripts/Guide.cs" id="1_l2xgk"]
+[ext_resource type="Script" uid="uid://saddplwxqib0" path="res://Scripts/BackBtn.cs" id="2_4jk54"]
+
+[node name="Guide" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = -2.0
+offset_right = 4.0
+offset_bottom = -2.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_l2xgk")
+
+[node name="BoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 2
+offset_left = -1.0
+offset_top = 3.0
+offset_right = 1279.0
+offset_bottom = 214.0
+alignment = 1
+
+[node name="Title" type="Label" parent="BoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 35
+text = "Cara Kerja Karya 2D"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CaraKerja" type="Label" parent="."]
+layout_mode = 2
+offset_left = 2.0
+offset_top = 216.0
+offset_right = 1282.0
+offset_bottom = 343.0
+text = "1. Jalankan Aplikasi 1
+2. Jalankan Aplikas i2 
+3. Jalankan Aplikasi 3
+4. Jalankan Aplikasi 4
+5. Jalankan Aplikasi 5"
+horizontal_alignment = 1
+
+[node name="BtnBack2" type="Button" parent="."]
+layout_mode = 0
+offset_left = 1172.0
+offset_top = 15.0
+offset_right = 1262.0
+offset_bottom = 77.0
+text = "Back"
+script = ExtResource("2_4jk54")
+
+[connection signal="pressed" from="BtnBack2" to="BtnBack2" method="_on_BtnBack_pressed"]

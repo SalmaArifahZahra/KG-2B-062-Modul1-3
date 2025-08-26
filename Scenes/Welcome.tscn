@@ -1,0 +1,130 @@
+[gd_scene load_steps=6 format=3 uid="uid://2jnayay8fv7m"]
+
+[ext_resource type="Script" uid="uid://drr1n1l6w3x2r" path="res://Scripts/Welcome.cs" id="1_058be"]
+[ext_resource type="Texture2D" uid="uid://gx26f87kh02a" path="res://Assets/background1.png" id="2_xr8u3"]
+
+[sub_resource type="SystemFont" id="SystemFont_eujoe"]
+font_names = PackedStringArray("Impact")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xr8u3"]
+bg_color = Color(0.556863, 0.411765, 0.901961, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_eujoe"]
+bg_color = Color(0.556863, 0.411765, 0.901961, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[node name="Welcome" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_058be")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 3.0
+offset_top = -3.0
+offset_right = -1.0
+offset_bottom = 5.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_xr8u3")
+expand_mode = 1
+
+[node name="Title" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -185.0
+offset_top = -238.0
+offset_right = 185.0
+offset_bottom = -152.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_outline_color = Color(0.544966, 0.37218, 1, 1)
+theme_override_constants/outline_size = 25
+theme_override_fonts/font = SubResource("SystemFont_eujoe")
+theme_override_font_sizes/font_size = 70
+text = "GAMIFY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -356.0
+offset_top = -108.0
+offset_right = 352.0
+offset_bottom = 212.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="BtnKarya1" type="Button" parent="VBoxContainer2"]
+clip_contents = true
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxFlat_xr8u3")
+text = "PROYEK 1"
+
+[node name="BtnKarya2" type="Button" parent="VBoxContainer2"]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxFlat_eujoe")
+text = "PROYEK 2"
+
+[node name="BtnKarya3" type="Button" parent="VBoxContainer2"]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxFlat_eujoe")
+text = "PROYEK 3"
+
+[node name="BtnAbout" type="Button" parent="VBoxContainer2"]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxFlat_eujoe")
+text = "ABOUT"
+
+[node name="BtnGuide" type="Button" parent="VBoxContainer2"]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxFlat_eujoe")
+text = "GUIDE"
+
+[node name="BtnExit" type="Button" parent="VBoxContainer2"]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxFlat_eujoe")
+text = "EXIT
+"
+
+[connection signal="pressed" from="VBoxContainer2/BtnKarya1" to="." method="_on_BtnKarya1_pressed"]
+[connection signal="pressed" from="VBoxContainer2/BtnKarya2" to="." method="_on_BtnKarya2_pressed"]
+[connection signal="pressed" from="VBoxContainer2/BtnKarya3" to="." method="_on_BtnKarya3_pressed"]
+[connection signal="pressed" from="VBoxContainer2/BtnAbout" to="." method="_on_BtnAbout_pressed"]
+[connection signal="pressed" from="VBoxContainer2/BtnGuide" to="." method="_on_BtnGuide_pressed"]
+[connection signal="pressed" from="VBoxContainer2/BtnExit" to="." method="_on_BtnExit_pressed"]

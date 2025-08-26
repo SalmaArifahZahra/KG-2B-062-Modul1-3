@@ -1,0 +1,31 @@
+[gd_scene load_steps=3 format=3 uid="uid://bi12s11cu2d5t"]
+
+[ext_resource type="Script" uid="uid://dh7o20eoe03g5" path="res://Scripts/Karya1.cs" id="1_s751k"]
+[ext_resource type="Script" uid="uid://saddplwxqib0" path="res://Scripts/BackBtn.cs" id="2_4qp7f"]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_s751k")
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+
+[node name="BtnBack" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = -3456.0
+offset_top = -25728.0
+offset_right = -3411.0
+offset_bottom = -25697.0
+text = "Back"
+script = ExtResource("2_4qp7f")
+
+[node name="BtnBack" type="Button" parent="."]
+offset_left = 1136.0
+offset_top = 49.0
+offset_right = 1226.0
+offset_bottom = 111.0
+text = "Back"
+script = ExtResource("2_4qp7f")
+
+[connection signal="pressed" from="Control/BtnBack" to="Control/BtnBack" method="_on_BtnBack_pressed"]
+[connection signal="pressed" from="BtnBack" to="BtnBack" method="_on_BtnBack_pressed"]
