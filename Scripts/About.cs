@@ -10,8 +10,13 @@ public partial class About: Control
 	{
 	}
 
-	private void _on_BtnBack_pressed()
-	{
-		GetTree().ChangeSceneToFile("res://Scenes/Welcome.tscn");
-	}
+	//private void _on_BtnBack_pressed()
+	//{
+		//GetTree().ChangeSceneToFile("res://Scenes/Welcome.tscn");
+	//}
+	private void _on_texture_button_pressed()
+{
+	GetTree().ChangeSceneToFile("res://Scenes/Welcome.tscn");
+}
+
 }

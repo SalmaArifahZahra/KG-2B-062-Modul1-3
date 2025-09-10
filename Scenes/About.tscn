@@ -1,8 +1,8 @@
 [gd_scene load_steps=4 format=3 uid="uid://dxn4pvqq76s1n"]
 
 [ext_resource type="Script" uid="uid://dbucrlvrmh6kj" path="res://Scripts/About.cs" id="1_6oxj2"]
-[ext_resource type="Texture2D" uid="uid://b443y4sr5jgsv" path="res://Assets/photo_salma.png" id="2_j0t0u"]
-[ext_resource type="Script" uid="uid://saddplwxqib0" path="res://Scripts/BackBtn.cs" id="3_mh4jx"]
+[ext_resource type="Texture2D" uid="uid://cnwlkepgivtmr" path="res://Assets/about.jpg" id="3_7ngfu"]
+[ext_resource type="Texture2D" uid="uid://d2fkmwx3s34uv" path="res://Assets/back.png" id="3_mh4jx"]
 
 [node name="About" type="Control"]
 layout_mode = 3
@@ -13,34 +13,26 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_6oxj2")
 
-[node name="LabelIdentitas" type="Label" parent="."]
-layout_mode = 2
-offset_left = 91.0
-offset_top = 324.0
-offset_right = 747.0
-offset_bottom = 531.0
-size_flags_vertical = 1
-theme_override_font_sizes/font_size = 45
-text = "Nama    : Salma Arifah Zahra
-Kelas     :  2B 
-NIM       : 241511062"
-vertical_alignment = 1
-
 [node name="TextureRect" type="TextureRect" parent="."]
-layout_mode = 0
-offset_left = 815.0
-offset_top = -21.0
-offset_right = 1217.0
-offset_bottom = 693.0
-texture = ExtResource("2_j0t0u")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 3.0
+offset_top = -3.0
+offset_right = -1.0
+offset_bottom = 5.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_7ngfu")
+expand_mode = 1
 
-[node name="BtnBack" type="Button" parent="."]
+[node name="TextureButton" type="TextureButton" parent="."]
 layout_mode = 0
-offset_left = 1172.0
-offset_top = 15.0
-offset_right = 1262.0
-offset_bottom = 77.0
-text = "Back"
-script = ExtResource("3_mh4jx")
+offset_left = 551.0
+offset_top = 504.0
+offset_right = 691.0
+offset_bottom = 537.0
+texture_normal = ExtResource("3_mh4jx")
 
-[connection signal="pressed" from="BtnBack" to="BtnBack" method="_on_BtnBack_pressed"]
+[connection signal="pressed" from="TextureButton" to="." method="_on_texture_button_pressed"]

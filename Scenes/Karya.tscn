@@ -1,0 +1,13 @@
+[gd_scene load_steps=2 format=3 uid="uid://cx2lsv5tx3gls"]
+
+[sub_resource type="CSharpScript" id="CSharpScript_p1gcg"]
+script/source = "using Godot;
+using System;
+
+public partial class Karya : Node2D
+{
+}
+"
+
+[node name="Karya" type="Node2D"]
+script = SubResource("CSharpScript_p1gcg")

@@ -8,7 +8,13 @@ public partial class Welcome: Control
 	public override void _Ready()
 	{
 	}
-
+	
+	 private void _on_btn_karya_pressed()
+	{
+		
+		GetTree().ChangeSceneToFile("res://Scenes/Karyas.tscn");
+	}
+	
 	private void _on_BtnKarya1_pressed()
 	{
 		GetTree().ChangeSceneToFile("res://Scenes/Karya1.tscn");

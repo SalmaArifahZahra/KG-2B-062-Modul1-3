@@ -1,20 +1,21 @@
 [gd_scene load_steps=6 format=3 uid="uid://2jnayay8fv7m"]
 
 [ext_resource type="Script" uid="uid://drr1n1l6w3x2r" path="res://Scripts/Welcome.cs" id="1_058be"]
-[ext_resource type="Texture2D" uid="uid://gx26f87kh02a" path="res://Assets/background1.png" id="2_xr8u3"]
+[ext_resource type="Texture2D" uid="uid://coogeweysrfbv" path="res://Assets/background-pink.jpg" id="2_xr8u3"]
 
 [sub_resource type="SystemFont" id="SystemFont_eujoe"]
 font_names = PackedStringArray("Impact")
+subpixel_positioning = 0
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xr8u3"]
-bg_color = Color(0.556863, 0.411765, 0.901961, 1)
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_eujoe"]
+bg_color = Color(0.996078, 0.513726, 0.729412, 1)
 corner_radius_top_left = 10
 corner_radius_top_right = 10
 corner_radius_bottom_right = 10
 corner_radius_bottom_left = 10
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_eujoe"]
-bg_color = Color(0.556863, 0.411765, 0.901961, 1)
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xr8u3"]
+bg_color = Color(0.996078, 0.513726, 0.729412, 1)
 corner_radius_top_left = 10
 corner_radius_top_right = 10
 corner_radius_bottom_right = 10
@@ -50,17 +51,17 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -185.0
-offset_top = -238.0
-offset_right = 185.0
-offset_bottom = -152.0
+offset_left = -273.0
+offset_top = -306.0
+offset_right = 254.0
+offset_bottom = -211.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_colors/font_outline_color = Color(0.544966, 0.37218, 1, 1)
+theme_override_colors/font_outline_color = Color(0.994833, 0.42995, 0.695478, 1)
 theme_override_constants/outline_size = 25
 theme_override_fonts/font = SubResource("SystemFont_eujoe")
-theme_override_font_sizes/font_size = 70
-text = "GAMIFY"
+theme_override_font_sizes/font_size = 77
+text = "WELCOME WORLD"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -71,38 +72,50 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -356.0
-offset_top = -108.0
-offset_right = 352.0
-offset_bottom = 212.0
+offset_left = -228.0
+offset_top = -163.0
+offset_right = 225.0
+offset_bottom = 169.0
 grow_horizontal = 2
 grow_vertical = 2
+
+[node name="BtnKarya2" type="Button" parent="VBoxContainer2"]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.261163, 0.0546096, 0.135942, 1)
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxFlat_eujoe")
+text = "QUIZ"
+
+[node name="BtnKarya" type="Button" parent="VBoxContainer2"]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.678431, 0.215686, 0.392157, 1)
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxFlat_eujoe")
+text = "KARYAKU"
 
 [node name="BtnKarya1" type="Button" parent="VBoxContainer2"]
 clip_contents = true
 custom_minimum_size = Vector2(50, 50)
 layout_mode = 2
+theme_override_colors/font_color = Color(0.678431, 0.215686, 0.392157, 1)
 theme_override_font_sizes/font_size = 25
 theme_override_styles/normal = SubResource("StyleBoxFlat_xr8u3")
-text = "PROYEK 1"
-
-[node name="BtnKarya2" type="Button" parent="VBoxContainer2"]
-custom_minimum_size = Vector2(0, 50)
-layout_mode = 2
-theme_override_font_sizes/font_size = 25
-theme_override_styles/normal = SubResource("StyleBoxFlat_eujoe")
-text = "PROYEK 2"
+text = "KARYA 1"
 
 [node name="BtnKarya3" type="Button" parent="VBoxContainer2"]
 custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
+theme_override_colors/font_color = Color(0.678431, 0.215686, 0.392157, 1)
 theme_override_font_sizes/font_size = 25
 theme_override_styles/normal = SubResource("StyleBoxFlat_eujoe")
-text = "PROYEK 3"
+text = "KARYA 2"
 
 [node name="BtnAbout" type="Button" parent="VBoxContainer2"]
 custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
+theme_override_colors/font_color = Color(0.678431, 0.215686, 0.392157, 1)
 theme_override_font_sizes/font_size = 25
 theme_override_styles/normal = SubResource("StyleBoxFlat_eujoe")
 text = "ABOUT"
@@ -110,6 +123,7 @@ text = "ABOUT"
 [node name="BtnGuide" type="Button" parent="VBoxContainer2"]
 custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
+theme_override_colors/font_color = Color(0.678431, 0.215686, 0.392157, 1)
 theme_override_font_sizes/font_size = 25
 theme_override_styles/normal = SubResource("StyleBoxFlat_eujoe")
 text = "GUIDE"
@@ -117,13 +131,15 @@ text = "GUIDE"
 [node name="BtnExit" type="Button" parent="VBoxContainer2"]
 custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
+theme_override_colors/font_color = Color(0.678431, 0.215686, 0.392157, 1)
 theme_override_font_sizes/font_size = 25
 theme_override_styles/normal = SubResource("StyleBoxFlat_eujoe")
 text = "EXIT
 "
 
-[connection signal="pressed" from="VBoxContainer2/BtnKarya1" to="." method="_on_BtnKarya1_pressed"]
 [connection signal="pressed" from="VBoxContainer2/BtnKarya2" to="." method="_on_BtnKarya2_pressed"]
+[connection signal="pressed" from="VBoxContainer2/BtnKarya" to="." method="_on_btn_karya_pressed"]
+[connection signal="pressed" from="VBoxContainer2/BtnKarya1" to="." method="_on_BtnKarya1_pressed"]
 [connection signal="pressed" from="VBoxContainer2/BtnKarya3" to="." method="_on_BtnKarya3_pressed"]
 [connection signal="pressed" from="VBoxContainer2/BtnAbout" to="." method="_on_BtnAbout_pressed"]
 [connection signal="pressed" from="VBoxContainer2/BtnGuide" to="." method="_on_BtnGuide_pressed"]
